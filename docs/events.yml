@@ -1,0 +1,28 @@
+# Eventos padrão do projeto
+
+events:
+  - name: page_view
+    description: Disparado quando uma página/rota é exibida
+    properties:
+      - page        # ex.: "/bonus"
+      - route       # alias opcional
+      - referrer    # opcional
+      - variant     # opcional
+
+  - name: cta_view
+    description: Disparado quando um CTA fica visível ou é exibido
+    properties:
+      - page        # ex.: "/bonus"
+      - component   # ex.: "Hero"
+      - cta_id      # ex.: "bonus-primary"
+      - label       # opcional
+      - variant     # opcional
+
+  - name: cta_click
+    description: Disparado quando um CTA é clicado
+    properties:
+      - page
+      - component
+      - cta_id
+      - label       # opcional
+      - variant     # opcional
